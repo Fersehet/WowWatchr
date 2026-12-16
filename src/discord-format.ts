@@ -38,8 +38,8 @@ export interface Post {
   image: Buffer | null;
 }
 
-const API_LOCALES: Record<Lang, string> = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR' };
-const NUM_LOCALES: Record<Lang, string> = { de: 'de-DE', en: 'en-GB', ru: 'ru-RU', fr: 'fr-FR' };
+const API_LOCALES: Record<Lang, string> = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR', es: 'es_ES' };
+const NUM_LOCALES: Record<Lang, string> = { de: 'de-DE', en: 'en-GB', ru: 'ru-RU', fr: 'fr-FR', es: 'es-ES' };
 const DIFF_COLORS: Record<Difficulty, string> = { normal: '#5fd068', heroic: '#5aa9ff', mythic: '#c58bff' };
 const RED = '#ff5a5a';
 
@@ -79,6 +79,15 @@ export const TEXTS: Record<Lang, Record<string, any>> = {
     statsLater: 'Les stats des joueurs arrivent dès que le log Warcraft Logs est en ligne.', footer: 'WowWatchr · API Blizzard', footerLogs: 'WowWatchr · API Blizzard + Warcraft Logs',
     testTitle: 'Message de test WowWatchr', testNote: 'WowWatchr est connecté à ce salon. Voici à quoi ressembleront tes messages (exemple).',
     diff: { normal: 'Normal', heroic: 'Héroïque', mythic: 'Mythique' },
+  },
+  es: {
+    result: 'Resultado', interrupts: 'Interrupciones', newBest: 'Nuevo récord', run: 'Mazmorra M+', timed: 'En tiempo +{n}', overTime: 'Fuera de tiempo', killed: '{boss} ha caído',
+    time: 'Tiempo', toSpare: 'Margen', over: 'Exceso', runRating: 'Puntuación', affixes: 'Afijos', ilvl: 'Nivel de objeto', group: 'Grupo',
+    dps: 'DPS', hps: 'HPS', player: 'Jugador', dth: 'Mrt', int: 'Int', prs: 'Prs', tries: 'Intentos', fight: 'Combate', bestWipe: 'Mejor wipe', progress: 'Progreso',
+    topHps: 'Mejor HPS', mostInt: 'Más interrupciones', deaths: 'Muertes', more: '{n} jugadores · aquí los 5 mejores, todos en el log',
+    statsLater: 'Las estadísticas de los jugadores llegan en cuanto se suba el log a Warcraft Logs.', footer: 'WowWatchr · API de Blizzard', footerLogs: 'WowWatchr · API de Blizzard + Warcraft Logs',
+    testTitle: 'Mensaje de prueba de WowWatchr', testNote: 'WowWatchr está conectado a este canal. Así se verán tus mensajes (datos de ejemplo).',
+    diff: { normal: 'Normal', heroic: 'Heroico', mythic: 'Mítico' },
   },
 };
 

@@ -161,10 +161,10 @@ test('Log-Zuordnung: Dungeon nach Key und Zeit, Boss nach Name und Schwierigkeit
   assert.equal(findLog(kill('Boss Seven'), [report]), null);
 });
 
-test('alle Texte der Posts gibt es in allen vier Sprachen', () => {
+test('alle Texte der Posts gibt es in allen fünf Sprachen', () => {
   const keys = (o: object) => Object.keys(o).sort();
-  for (const lang of ['de', 'ru', 'fr'] as const) assert.deepEqual(keys(TEXTS[lang]), keys(TEXTS.en), lang);
-  for (const lang of ['de', 'en', 'ru', 'fr'] as const) {
+  for (const lang of ['de', 'ru', 'fr', 'es'] as const) assert.deepEqual(keys(TEXTS[lang]), keys(TEXTS.en), lang);
+  for (const lang of ['de', 'en', 'ru', 'fr', 'es'] as const) {
     const post = buildPost({ kind: 'run', run: run(1, 14) }, null, { ...LOOK, lang }, 'Vaelric');
     assert.ok(!/undefined/.test(JSON.stringify(post.payload)), lang);
   }

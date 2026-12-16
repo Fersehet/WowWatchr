@@ -1,5 +1,5 @@
-// Alle Texte von Overlay und Editor in den vier Sprachen.
-export const LANGS = ['de', 'en', 'ru', 'fr'];
+// Alle Texte von Overlay und Editor in den fünf Sprachen.
+export const LANGS = ['de', 'en', 'ru', 'fr', 'es'];
 
 export const TEXTS = {
   de: {
@@ -161,5 +161,45 @@ export const TEXTS = {
     obs: 'Ajouter à OBS', linkRotate: 'Rotation automatique', copy: 'Copier', copied: 'Copié !',
     obsHint: 'OBS : Ajouter une source → Navigateur → coller l’URL. Largeur {w}, hauteur {h}.',
     preview: 'Aperçu', auto: 'Rotation', checker: 'Damier = transparent dans OBS',
+  },
+  es: {
+    discord: 'Discord', discordHook: 'Enlace del webhook', discordSave: 'Conectar', discordRemove: 'Desconectar', discordOn: 'Conectado. El enlace se queda en el servidor.', discordOff: 'Sin conectar.', discordInvalid: 'Eso no es un enlace de webhook de Discord.',
+    discordStyle: 'Aspecto', discordTable: 'Tabla (texto)', discordTiles: 'Mosaicos (imagen)', discordMix: 'Mix (imagen con tabla)', discordLang: 'Idioma de los mensajes', discordTest: 'Enviar mensaje de prueba', discordTestOk: 'Mensaje de prueba enviado.', discordTestFail: 'No se ha podido enviar el mensaje de prueba, revisa el enlace.',
+    discordHint: 'Discord: Editar canal → Integraciones → Webhooks → Nuevo webhook → Copiar URL del webhook. Se publica un mensaje con cada nuevo récord en una mazmorra, con cada jefe derrotado y, con Warcraft Logs, con cada mazmorra registrada en un log.',
+    design: 'Apariencia',
+    stLogs: 'Warcraft Logs', stLogsError: 'Ahora mismo no se puede acceder a Warcraft Logs.', stNoLogStats: 'Este log no tiene datos de jugadores.',
+    stDps: 'DPS', stHps: 'HPS', stHours: '{t} h', stPlayer: 'Jugador', stDeaths: 'Muertes', stInterrupts: 'Interrupciones', stParse: 'Parse', stRaidLength: 'Duración de la banda', stTries: 'Intentos', stWipes: 'Wipes',
+    stDifficulty: 'Dificultad', stBestTry: 'Mejor intento', stKillTime: 'Tiempo del kill', stTimeOnBoss: 'Tiempo en el jefe', stKilled: 'Derrotado', stKill: 'Kill', stLastTry: 'Último intento',
+    tabOverlay: 'Overlay', tabStats: 'Estadísticas', aViews: 'Vistas',
+    stMplusHead: 'Índice M+ · mejores mazmorras', stAvgKey: 'Piedra media', stChartNote: 'Una barra por mazmorra: puntuación de tu mejor intento. Rojo = fuera de tiempo.',
+    stSeason: 'Temporada actual', stTimed: 'Mazmorras en tiempo', stRaidProgress: 'Progreso de banda', stBossKills: 'Jefes derrotados',
+    stListHeadRaids: 'Últimas bandas',
+    stForeverNote: 'Blizzard no ofrece datos de mazmorras de WoW Forever, así que aquí solo aparecen las bandas. Los nuevos kills se guardan y aparecen cuando te desconectas.',
+    stSeasonNote: 'Blizzard solo guarda tu mejor intento en cada mazmorra. WowWatchr guarda cada nuevo récord, así que la lista crece con el tiempo. Los datos nuevos llegan cuando te desconectas.',
+    stDemoNote: 'Datos de ejemplo. Con una clave de Blizzard y un personaje, aquí aparecen tus mazmorras de verdad.',
+    stListHead: 'Últimas mazmorras y bandas', stListHint: 'Haz clic en una fila', stDay: 'Día', stAllDays: 'Todos los días', stNoDay: 'No hay nada guardado ese día.', stPerPage: 'Por página', stPageOf: 'Página {a} de {b}', stPagePrev: 'Página anterior', stPageNext: 'Página siguiente', stNoRuns: 'Aún no hay mazmorras guardadas. Aparecen la próxima vez que te desconectes.',
+    stInTime: '{n} en tiempo', stOverTime: 'Fuera de tiempo', stDepleted: 'Fallida', stKey: 'Piedra', stResult: 'Resultado', stRunRating: 'Puntuación', stPlayed: 'Jugada',
+    stAffixes: 'Afijos', stPlayers: '{n} jugadores', stRaidBadge: 'BANDA', stBoss: 'Jefe', stLastKill: 'Último kill', stKills: '{n} kills', stKillOne: '1 kill', stBosses: '{n} jefes', stBossOne: '1 jefe',
+    stFallen: 'Jefes derrotados', stProgress: 'Progreso de la banda', stNightsSoon: 'Las noches de banda con los jefes derrotados aparecen a partir de tu próximo kill.',
+    langLabel: 'Idioma', logout: 'Cerrar sesión', loading: 'Cargando…',
+    loginEyebrow: 'Editor de overlay', loginH: 'Iniciar sesión', loginSub: 'Después de iniciar sesión vas directo al editor de tu overlay de OBS.',
+    loginUser: 'Nombre de usuario', loginPass: 'Contraseña', loginBtn: 'Iniciar sesión',
+    loginWrong: 'Nombre de usuario o contraseña incorrectos.', loginMissing: 'Escribe tu nombre de usuario y tu contraseña.',
+    loginLocked: 'Demasiados intentos. Vuelve a probar en 15 minutos.',
+    loginDisabled: 'El inicio de sesión aún no está configurado en este servidor: añade ADMIN_PASSWORD en .env y reinicia el servidor.',
+    loginNoServer: 'Ahora mismo no se puede acceder al servidor de WowWatchr.',
+    character: 'Personaje', dungeon: 'Mazmorra', noDungeons: 'Aún no hay mazmorras', level: 'Nivel', mplus: 'Mítica+', raid: 'Banda', recent: 'Mejores de la temporada', season: 'Temporada',
+    ilvl: 'Nivel de objeto', score: 'Índice M+', timed: 'En tiempo', best: 'Mejor piedra', progress: 'Progreso', kills: 'Kills', parse: 'Mejor parse',
+    portrait: 'Marcador de posición para el retrato del personaje',
+    stat: { crit: 'Crítico', haste: 'Celeridad', mastery: 'Maestría', versatility: 'Versatilidad' },
+    main: { strength: 'Fuerza', agility: 'Agilidad', intellect: 'Intelecto' }, health: 'Salud', raidShort: 'Banda',
+    tert: { leech: 'Parasitar', avoidance: 'Elusión', speed: 'Velocidad' },
+    diff: { normal: 'Normal', heroic: 'Heroico', mythic: 'Mítico' }, diffShort: { normal: 'N', heroic: 'H', mythic: 'M' },
+    demo: 'Modo demo (datos de ejemplo)', region: 'Región', dataLoading: 'Cargando datos del personaje …', live: 'Datos reales', notFound: 'Personaje no encontrado, se muestran datos de ejemplo', offline: 'No se puede acceder a Blizzard', noKey: 'Sin clave de Blizzard, se muestran datos de ejemplo', saveError: 'No se ha podido guardar, revisa el servidor', editorLang: 'Idioma', name: 'Nombre', realm: 'Reino', surname: 'Apellido', game: 'Juego',
+    layout: 'Disposición', layoutA: 'Clásico', layoutC: 'Barra', layoutD: 'Barra lateral',
+    pages: 'Páginas', interval: 'Cambiar cada (segundos)', scale: 'Tamaño (%)', opacity: 'Opacidad del fondo (%)', bgColor: 'Color de fondo', bgReset: 'Fondo predeterminado', scaleHint: 'Para 1440p usa 133 %, para 4K 200 %. El overlay se sigue viendo nítido; la anchura y la altura para OBS crecen con él.', overlayLang: 'Idioma del overlay', accent: 'Color de acento', accentReset: 'Color predeterminado', diffColors: 'Dificultades', diffColored: 'En color (verde, azul, morado)', diffAccent: 'En el color de acento',
+    obs: 'Añadir a OBS', linkRotate: 'Rotación automática', copy: 'Copiar', copied: '¡Copiado!',
+    obsHint: 'OBS: Añadir fuente → Navegador → pega la URL. Anchura {w}, altura {h}.',
+    preview: 'Vista previa', auto: 'Rotación', checker: 'Fondo de cuadros = transparente en OBS',
   },
 };

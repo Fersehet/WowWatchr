@@ -3,8 +3,8 @@
 import { TEXTS } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
-const LOCALES = { de: 'de-DE', en: 'en-GB', ru: 'ru-RU', fr: 'fr-FR' };
-const API_LOCALES = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR' };
+const LOCALES = { de: 'de-DE', en: 'en-GB', ru: 'ru-RU', fr: 'fr-FR', es: 'es-ES' };
+const API_LOCALES = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR', es: 'es_ES' };
 const DIFFS = ['normal', 'heroic', 'mythic'];
 // WoW Forever: kein Mythisch+ und nur eine Schwierigkeit
 let game = 'retail';

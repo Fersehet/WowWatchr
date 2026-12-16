@@ -5,6 +5,7 @@ const NAMES: Record<Lang, { spec: string; hero: string; dungeons: string[] }> = 
   en: { spec: 'Frost Mage', hero: 'Frostfire', dungeons: ["Magisters' Terrace", 'Skyreach', "Algeth'ar Academy", 'Pit of Saron', 'Seat of the Triumvirate'] },
   ru: { spec: 'Маг «Лёд»', hero: 'Ледяной огонь', dungeons: ['Терраса Магистров', 'Небесный Путь', "Академия Алгет'ар", 'Яма Сарона', 'Престол Триумвирата'] },
   fr: { spec: 'Mage Givre', hero: 'Feu de givre', dungeons: ['Terrasse des Magistères', 'Orée-du-Ciel', "Académie d'Algeth'ar", 'Fosse de Saron', 'Siège du Triumvirat'] },
+  es: { spec: 'Mago Escarcha', hero: 'Pirofrío', dungeons: ['Bancal del Magister', 'Trecho Celestial', "Academia Algeth'ar", 'Foso de Saron', 'Trono del Triunvirato'] },
 };
 
 const RUNS = [
@@ -44,20 +45,20 @@ export function demoState(settings: Settings) {
 }
 
 // Beispiel-Verlauf für die Statistik-Seite, Namen in allen Sprachen wie bei Blizzard
-const loc = (de: string, en: string, ru: string, fr: string) => ({ de_DE: de, en_US: en, ru_RU: ru, fr_FR: fr });
-const dungeon = (i: number) => loc(NAMES.de.dungeons[i], NAMES.en.dungeons[i], NAMES.ru.dungeons[i], NAMES.fr.dungeons[i]);
-const AFFIXES = [loc('Verstärkt', 'Fortified', 'Укрепленный', 'Fortifié'), loc('Tyrannisch', 'Tyrannical', 'Тиранический', 'Tyrannique')];
+const loc = (de: string, en: string, ru: string, fr: string, es: string) => ({ de_DE: de, en_US: en, ru_RU: ru, fr_FR: fr, es_ES: es });
+const dungeon = (i: number) => loc(NAMES.de.dungeons[i], NAMES.en.dungeons[i], NAMES.ru.dungeons[i], NAMES.fr.dungeons[i], NAMES.es.dungeons[i]);
+const AFFIXES = [loc('Verstärkt', 'Fortified', 'Укрепленный', 'Fortifié', 'Reforzada'), loc('Tyrannisch', 'Tyrannical', 'Тиранический', 'Tyrannique', 'Tiránica')];
 const PARTY = [
-  ['Vaelric', loc('Frost-Magier', 'Frost Mage', 'Маг «Лёд»', 'Mage Givre'), 284],
-  ['Brannox', loc('Schutz-Krieger', 'Protection Warrior', 'Воин «Защита»', 'Guerrier Protection'), 286],
-  ['Lyssia', loc('Heilig-Priester', 'Holy Priest', 'Жрец «Свет»', 'Prêtre Sacré'), 283],
-  ['Kortha', loc('Verwüstung-Dämonenjäger', 'Havoc Demon Hunter', 'Охотник на демонов «Истребление»', 'Chasseur de démons Dévastation'), 285],
-  ['Elowyn', loc('Wiederherstellung-Druide', 'Restoration Druid', 'Друид «Исцеление»', 'Druide Restauration'), 282],
+  ['Vaelric', loc('Frost-Magier', 'Frost Mage', 'Маг «Лёд»', 'Mage Givre', 'Mago Escarcha'), 284],
+  ['Brannox', loc('Schutz-Krieger', 'Protection Warrior', 'Воин «Защита»', 'Guerrier Protection', 'Guerrero Protección'), 286],
+  ['Lyssia', loc('Heilig-Priester', 'Holy Priest', 'Жрец «Свет»', 'Prêtre Sacré', 'Sacerdote Sagrado'), 283],
+  ['Kortha', loc('Verwüstung-Dämonenjäger', 'Havoc Demon Hunter', 'Охотник на демонов «Истребление»', 'Chasseur de démons Dévastation', 'Cazador de demonios Devastación'), 285],
+  ['Elowyn', loc('Wiederherstellung-Druide', 'Restoration Druid', 'Друид «Исцеление»', 'Druide Restauration', 'Druida Restauración'), 282],
 ] as const;
 const LIMITS = [1_980_000, 1_680_000, 1_920_000, 2_100_000, 2_040_000];
 const DAY = 86_400_000;
-const RAID_NAME = loc('Beispielraid', 'Sample raid', 'Пример рейда', "Raid d'exemple");
-const boss = (n: number) => loc(`Boss ${n}`, `Boss ${n}`, `Босс ${n}`, `Boss ${n}`);
+const RAID_NAME = loc('Beispielraid', 'Sample raid', 'Пример рейда', "Raid d'exemple", 'Banda de ejemplo');
+const boss = (n: number) => loc(`Boss ${n}`, `Boss ${n}`, `Босс ${n}`, `Boss ${n}`, `Jefe ${n}`);
 
 export const DEMO_CODE = 'DemoReport000001';
 
