@@ -10,12 +10,12 @@ export type Status = 'loading' | 'live' | 'notFound' | 'offline';
 type Json = Record<string, any>;
 type Fetch = typeof fetch;
 
-const LOCALES: Record<Lang, string> = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR' };
+const LOCALES: Record<Lang, string> = { de: 'de_DE', en: 'en_US', ru: 'ru_RU', fr: 'fr_FR', es: 'es_ES' };
 // Jede Saison seit Dragonflight hat acht Dungeons
 const SEASON_DUNGEONS = 8;
 // Spezialisierung und Klasse in der Reihenfolge der Sprache
 const SPEC: Record<Lang, (spec: string, cls: string) => string> = {
-  de: (s, c) => `${s}-${c}`, en: (s, c) => `${s} ${c}`, fr: (s, c) => `${c} ${s}`, ru: (s, c) => `${c} «${s}»`,
+  de: (s, c) => `${s}-${c}`, en: (s, c) => `${s} ${c}`, fr: (s, c) => `${c} ${s}`, ru: (s, c) => `${c} «${s}»`, es: (s, c) => `${c} ${s}`,
 };
 // Grobe Skala für den Balken: 4000 Wertung = voll
 const SCORE_FULL = 4000;

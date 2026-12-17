@@ -102,7 +102,7 @@ test('baut den Overlay-Zustand aus den Blizzard-Daten, auf Deutsch', async () =>
   assert.deepEqual(state.snapshot.runs[1], {
     at: 1, season: 17, dungeonId: 161, dungeon: names('Skyreach', 'Himmelsnadel'), key: 14, ms: 1_400_000, limit: 1_800_000, result: 2, rating: 301.3,
     affixes: [names('Fortified', 'Verstärkt')],
-    members: [{ name: 'Vaelric', realm: names('Der Rat von Dalaran', 'Der Rat von Dalaran'), spec: { de_DE: 'Frost-Magier', en_US: 'Frost Mage', ru_RU: 'Mage «Frost»', fr_FR: 'Mage Frost' }, ilvl: 284 }],
+    members: [{ name: 'Vaelric', realm: names('Der Rat von Dalaran', 'Der Rat von Dalaran'), spec: { de_DE: 'Frost-Magier', en_US: 'Frost Mage', ru_RU: 'Mage «Frost»', fr_FR: 'Mage Frost', es_ES: 'Mage Frost' }, ilvl: 284 }],
   });
   assert.deepEqual(state.snapshot.raids.map((r) => r.bosses.length), [1, 2]);
   assert.equal(state.raid.bosses, 6);

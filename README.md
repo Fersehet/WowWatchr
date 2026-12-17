@@ -18,7 +18,7 @@ Show your **World of Warcraft** stats in your OBS stream: character, Mythic+ and
 - A **Statistics** page in the editor: your recent dungeons and raids, each row opens with the group, timer, affixes and the bosses killed, with a day filter and pages
 - Real character data from the official Blizzard API, with your own free key, and optionally Warcraft Logs for tries, kill times and DPS, HPS, deaths, interrupts and parses per player
 - **Discord posts** through a webhook: every new best dungeon run and every boss kill, and with Warcraft Logs every logged run, filled in with the stats of every player once the report is up
-- Editor and overlay in English, German, Russian and French
+- Editor and overlay in English, German, Russian, French and Spanish
 
 ## What it looks like
 

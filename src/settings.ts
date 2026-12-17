@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
-export const LANGS = ['de', 'en', 'ru', 'fr'] as const;
+export const LANGS = ['de', 'en', 'ru', 'fr', 'es'] as const;
 export type Lang = (typeof LANGS)[number];
 
 const LAYOUTS = ['a', 'c', 'd'] as const;
